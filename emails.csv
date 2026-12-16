@@ -1,0 +1,11 @@
+id,expected,sender,subject,body,attachments
+S1,Low,library@campus-example.example,Book due on Friday,"Hi Asha, your borrowed book 'Computer Networks' is due this Friday. You can renew it at https://library.campus-example.example/renew. Thanks, Campus Library",
+S2,Low,rohan@team-example.example,Notes from today's meeting,"Hi all, here are the notes from today. We agreed to finish the report draft by next Wednesday and meet again on Thursday. Thanks, Rohan",
+S3,Low,orders@shop.northwind-example.example,Your order has shipped,"Hello Asha, your order #10482 has shipped. Track it at https://shop.northwind-example.example/track/10482. Your invoice is attached. Thank you for shopping with us.",invoice.pdf
+S4,Low,it-desk@campus-example.example,Password policy update,"Hello, from next month passwords must be 12 characters long. Please update your password before Friday at https://it.campus-example.example/password. IT staff will never ask you to share your password with anyone.",
+S5,Low,newsletter@chess-club-example.example,Club newsletter - December,"Hello members, the winter tournament starts on 20 December. Details are at http://chess-club-example.example/winter. See you at the board!",
+P1,High,security@paypa1.com,Your account is suspended,"Dear customer, your account suspended due to unusual activity. Verify your account immediately by entering your password at http://paypa1-secure.com/login or it will be closed.",
+P2,High,delivery@parcel-notice.example,Parcel held - pay fee,"Your parcel is waiting. Pay a small fee within 24 hours at http://203.0.113.45/pay and confirm your card number and the OTP sent to your phone.",
+P3,High,billing@fast-invoice.example,Final notice: unpaid invoice,"Final notice! Your invoice is overdue. Open the attached file and pay now at https://bit.ly/3xYzPay to avoid penalties.",invoice_dec.zip
+P4,High,support@micr0soft-support.net,Security alert for your Microsoft account,"Dear customer, we found a sign-in problem. Confirm your password in the attached form and log in at https://micr0soft-support.net/verify to keep access.",secure_form.html
+P5,Medium,ceo.office@mail-example.example,Quick favor,"Are you at your desk? I am in a meeting and cannot call. I need you to buy five gift cards for a client and send me the codes by reply. I will pay you back today.",

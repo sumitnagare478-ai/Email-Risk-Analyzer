@@ -1,0 +1,11 @@
+id,expected,label,score,reasons
+S1,Low,Low,0,
+S2,Low,Low,0,
+S3,Low,Low,1,Has attachment: invoice.pdf (+1)
+S4,Low,Medium,3,Mentions sensitive info: password (+3)
+S5,Low,Low,1,"Link uses http, not https: http://chess-club-example.example/winter (+1)"
+P1,High,High,16,"Urgent wording: immediately, account suspended, suspended (+3) | Mentions sensitive info: password, login (+3) | Link uses http, not https: http://paypa1-secure.com/login (+1) | Link domain imitates paypal: paypa1-secure.com (+4) | Sender domain imitates paypal: paypa1.com (+4) | Generic greeting instead of your name (+1)"
+P2,High,High,10,"Urgent wording: within 24 hours (+2) | Mentions sensitive info: otp, card number (+3) | Link uses http, not https: http://203.0.113.45/pay (+1) | Link goes to a raw IP address: 203.0.113.45 (+4)"
+P3,High,High,8,Urgent wording: final notice (+2) | Risky attachment type: invoice_dec.zip (+3) | Shortened link hides the destination: bit.ly (+3)
+P4,High,High,15,"Mentions sensitive info: password, log in (+3) | Risky attachment type: secure_form.html (+3) | Link domain imitates microsoft: micr0soft-support.net (+4) | Sender domain imitates microsoft: micr0soft-support.net (+4) | Generic greeting instead of your name (+1)"
+P5,Medium,Low,0,
